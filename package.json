@@ -1,0 +1,15 @@
+{
+  "name": "dsh-code-map",
+  "version": "0.1.0",
+  "description": "Gives the agent a compact map of the repo (files, one-line purpose, main symbols) at chat start, plus a code_map tool.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": { ".": "./index.js", "./map": "./map.js" },
+  "bin": { "dsh-code-map-summarize": "./summarize.js" },
+  "engines": { "node": ">=22" },
+  "license": "MIT",
+  "author": "joblessjoe",
+  "keywords": ["dsh", "deepseek-harness", "repo-map", "context"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "peerDependencies": { "@deepseek-ai/cordis": "*" }
+}

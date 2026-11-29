@@ -1,0 +1,5 @@
+- insert:
+    - id: code-map
+      name: 'dsh-code-map'
+      config:
+        budgetChars: 6000   # ~1.5k tokens injected at chat start
