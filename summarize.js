@@ -13,7 +13,7 @@ import { CACHE_FILE, gitFiles, loadCache, purposeOf } from './map.js'
 const dir = process.argv[2]
 const limit = Number(process.argv[process.argv.indexOf('--limit') + 1]) || 40
 const url = process.env.CODEMAP_LLM_URL ?? 'http://127.0.0.1:8082/v1'
-const model = process.env.CODEMAP_LLM_MODEL ?? 'qwen3.8-flash-next-iq2_xs'
+const model = process.env.CODEMAP_LLM_MODEL ?? 'default'
 if (!dir) { console.error('usage: summarize.js <repo-dir> [--limit N]'); process.exit(2) }
 
 const files = gitFiles(dir)
